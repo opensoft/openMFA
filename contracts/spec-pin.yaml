@@ -21,7 +21,7 @@ leg_role: spec
 source_repository: opensoft/openMFA-spec
 submodule_path: "spec"
 
-commit: "6cce5338122138b7d966d96d3afb59ae59cf92f2"
+commit: "238fc9ada828d4ee4cbaa789e315b4925b07ecf6"
 revision_kind: commit
 
 digest_algorithm: sha256
@@ -36,7 +36,7 @@ digest_algorithm: sha256
 # <oid>`, so a leg's own pin moving is drift too.
 digest_definition: sorted-ls-tree-r-v1
 digests:
-  tree_sha256: "1baded4e2b7572fe7ef16d99c88a160685375052a0661c3fe26d218b5c4150a5"
+  tree_sha256: "64f288cfc52ed0ee1082de2e505a78bfe53a4e716b7f493611b64304e3ead36a"
 
 verify_pin: scripts/validate-pins.py
 resync_runbook: "README.md#the-lockstep-invariant"
