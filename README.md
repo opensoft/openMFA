@@ -177,7 +177,7 @@ and approval. The current repository contains the project scaffold and design
 capture. Runtime services and APIs await governed implementation.
 
 Start with the [service design](spec/ideation/brainstorm/wallet-mfa-overview.md).
-The [cross-factory integration](https://github.com/opensoft/openxFactory/blob/docs/wallet-mfa-design/ideation/brainstorm/wallet-mfa-overview.md)
+The [cross-factory integration](https://github.com/opensoft/openxFactory/blob/main/ideation/brainstorm/wallet-mfa-overview.md)
 and [codeXfactory pilot](https://github.com/codeXfactory/codexFactory/blob/main/ideation/brainstorm/wallet-mfa-overview.md)
 describe shared boundaries and the first independent-human-approval use case.
 
